@@ -14,9 +14,9 @@ Below are some frequently asked questions or frequently encountered problems.
     请确保你已经启动了弹幕管理器的计时器。在有些版本下你无须这样做，但是也有一些版本下你需要专门启动定时器。
 3. **Typography art is often scrambled or mis-aligned? 经常出现字符拼图对齐错误等影响美观的问题？**
     
-    Please check that you have the fonts installed and that your computer can access/render the corresponding fonts. Some commonly seen required fonts are SimHei, YouYuan and MS Yahei.
+    Please check that you have the fonts installed and that your computer can access/render the corresponding fonts. Some commonly seen required fonts are SimHei, YouYuan and MS Yahei. Also check that your window size is appropriate. Some old Typography Art archives require a predetermined windowsize to coerce the space allocator to putting comments at specific positions.
     
-    请检查你有安装中文字体，并且你的浏览器可以正确渲染它们。常见的字体有黑体，幼圆和微软雅黑。（注意：Linux/*nix下系统又是无法通过中文名识别字体，这时请使用fontalias，如果有字体没有出现在fontalias里面也欢迎提交更改）
+    请检查你有安装中文字体，并且你的浏览器可以正确渲染它们。常见的字体有黑体，幼圆和微软雅黑。（注意：Linux/*nix下系统又是无法通过中文名识别字体，这时请使用fontalias，如果有字体没有出现在fontalias里面也欢迎提交更改）还有请检查你的播放器/弹幕银幕大小合适。有些旧版的弹幕存档会默认固定的窗口大小，来诱导空间规划器的特殊规划方式。
 
 ## Loading Problems 加载问题
 1. **Bilibili formatted XML file does not load (timeline empty). 弹幕文件无法载入。**
