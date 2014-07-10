@@ -2,6 +2,8 @@ Welcome to the CommentCoreLibrary wiki! You are free to share findings and notes
 
 ## Deployment
 - [[FAQ]]
+- [[Scripting]]
+- [[Fonts]]
 
 ## Resources
 - [[Debug]]
